@@ -1,23 +1,55 @@
-from flask import Flask, render_template, request
+from flask import Flask, render_template, request, redirect, url_for
 import json
 
 app = Flask(__name__)
 
 STORE_DATA = 'store.json'
 
+def read_json():
+    with open(STORE_DATA, 'r') as file:
+        return json.load(file)
+
+def write_json(update):
+    with open(STORE_DATA, 'w') as file:
+        json.dump(update, file, indent=4)
+
 @app.route('/')
 def index():
-     with open(STORE_DATA, 'r') as file:
-         blog_posts = json.load(file)
+    blog_posts = read_json()
 
-     return render_template('index.html', posts=blog_posts)
+    return render_template('index.html', posts=blog_posts), 200
 
 @app.route('/add', methods=['GET', 'POST'])
 def add():
     if request.method == 'POST':
-        # We will fill this in the next step
-        pass
+        blog_posts = read_json()
+
+        new_id = max([post['id'] for post in blog_posts], default=0) + 1
+
+        new_post = {
+            'id': new_id,
+            'author': request.form.get('author'),
+            'title': request.form.get('title'),
+            'content': request.form.get('content')
+        }
+
+        blog_posts.append(new_post)
+
+        write_json(blog_posts)
+
+        return redirect(url_for('index'))
+
     return render_template('add.html')
+
+@app.route('/delete/<int:post_id>', methods=["POST"])
+def delete(post_id):
+    blog_posts = read_json()
+    update_posts = [post for post in blog_posts if post.get('id') != post_id]
+    write_json(update_posts)
+
+    return redirect(url_for('index'))
+
+
 
 
 if __name__ == '__main__':
