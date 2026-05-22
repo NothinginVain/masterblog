@@ -24,21 +24,29 @@ h1 {
     text-align: center;
     font-size: 2.8rem;
     font-weight: 400;
-    margin-bottom: 45px;
+    margin-bottom: 20px;
     letter-spacing: -1px;
+    color: #111;
 }
 
-/* ---------- Home Link ---------- */
+/* ---------- Top Actions ---------- */
+
+.top-actions {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+/* ---------- Add Post Link ---------- */
 
 .home-link {
     display: inline-block;
-    margin-bottom: 45px;
     text-decoration: none;
     color: #111;
     font-size: 0.95rem;
     border: 1px solid #d8d8d8;
     border-radius: 999px;
     padding: 12px 22px;
+    background: white;
     transition: all 0.3s ease;
 }
 
@@ -62,7 +70,7 @@ h1 {
 
 .post:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
 }
 
 /* ---------- Post Title ---------- */
@@ -72,6 +80,7 @@ h1 {
     font-weight: 500;
     margin-bottom: 12px;
     line-height: 1.3;
+    color: #111;
 }
 
 /* ---------- Author ---------- */
@@ -90,14 +99,34 @@ h1 {
     color: #3d3d3d;
 }
 
-/* ---------- Form Styling ---------- */
+/* ---------- Post Actions ---------- */
+
+.post-actions {
+    margin-top: 22px;
+}
+
+/* ---------- Delete Link ---------- */
+
+.delete-link {
+    text-decoration: none;
+    color: #a25b5b;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.delete-link:hover {
+    color: #7e3131;
+}
+
+/* ---------- Form ---------- */
 
 form {
     background: white;
     border: 1px solid #ececec;
     border-radius: 20px;
     padding: 35px;
-    margin-top: 30px;
+    margin: 30px auto 0 auto;
+    max-width: 720px;
 }
 
 /* ---------- Labels ---------- */
@@ -132,7 +161,14 @@ textarea:focus {
     background-color: white;
 }
 
-/* ---------- Submit Button ---------- */
+/* ---------- Textarea ---------- */
+
+textarea {
+    resize: vertical;
+    min-height: 180px;
+}
+
+/* ---------- Buttons ---------- */
 
 button {
     border: none;
@@ -167,6 +203,7 @@ button:hover {
 /* ---------- Mobile ---------- */
 
 @media (max-width: 768px) {
+
     body {
         padding: 35px 20px;
     }
@@ -182,4 +219,34 @@ button:hover {
     .post h2 {
         font-size: 1.5rem;
     }
+
+    form {
+        padding: 25px;
+    }
+}
+
+.update-link {
+    text-decoration: none;
+    color: #4e6b8a;
+    font-size: 0.9rem;
+    margin-right: 18px;
+    transition: all 0.3s ease;
+}
+
+.update-link:hover {
+    color: #2e4d6d;
+}
+
+/* ---------- Like Link ---------- */
+
+.like-link {
+    text-decoration: none;
+    color: #c25757;
+    font-size: 0.95rem;
+    margin-right: 18px;
+    transition: all 0.3s ease;
+}
+
+.like-link:hover {
+    color: #a13d3d;
 }

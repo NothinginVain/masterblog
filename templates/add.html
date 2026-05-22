@@ -2,40 +2,65 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
     <title>Add Post</title>
 
     <link rel="stylesheet"
-          href="{{ url_for('static', filename='style.css') }}">
+          href="{{ url_for('static',
+          filename='style.css') }}">
 </head>
+
 <body>
 
-    <h1>Add a New Blog Post</h1>
+    <h1>Add New Post</h1>
 
     <form method="POST">
 
-        <label>Author:</label>
-        <input type="text" name="author" required>
+        <label for="author">
+            Author
+        </label>
 
-        <br><br>
+        <input
+            type="text"
+            id="author"
+            name="author"
+            required
+        >
 
-        <label>Title:</label>
-        <input type="text" name="title" required>
+        <label for="title">
+            Title
+        </label>
 
-        <br><br>
+        <input
+            type="text"
+            id="title"
+            name="title"
+            required
+        >
 
-        <label>Content:</label><br>
-        <textarea name="content" rows="6" cols="40" required></textarea>
+        <label for="content">
+            Content
+        </label>
 
-        <br><br>
+        <textarea
+            id="content"
+            name="content"
+            rows="8"
+            required>
+        </textarea>
 
-        <button type="submit">Add Post</button>
+        <button type="submit">
+            Publish Post
+        </button>
 
     </form>
 
-    <br>
-
-    <a href="/">Back Home</a>
+    <a href="/"
+       class="back-link">
+       ← Back Home
+    </a>
 
 </body>
 </html>

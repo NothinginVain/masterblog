@@ -3,12 +3,14 @@
         "id": 3,
         "author": "Joao Ramos",
         "title": "o passeio encostado a Parede",
-        "content": "Um homem s\u00f3 v\u00ea montes\u2026\r\n\u2026 E sente desejos.\r\nUm homem s\u00f3 v\u00ea mortos\u2026\r\n\u2026 E sente medos.\r\nUm homem s\u00f3 v\u00ea vinhas\r\nE sente a alegria e a ira.\r\nL\u00e1, no meio dos montes\r\nL\u00e1, onde o xisto sangra\r\nFerido pela ira das raizes e das eras."
+        "content": "Um homem s\u00f3 v\u00ea montes\u2026\r\n\u2026 E sente desejos.\r\nUm homem s\u00f3 v\u00ea mortos\u2026\r\n\u2026 E sente medos.\r\nUm homem s\u00f3 v\u00ea vinhas\r\nE sente a alegria e a ira.\r\nL\u00e1, no meio dos montes\r\nL\u00e1, onde o xisto sangra\r\nFerido pela ira das raizes e das eras.",
+        "likes": 1
     },
     {
         "id": 4,
         "author": "Jos\u00e9 Ramos",
         "title": "Um dia de cada vez ",
-        "content": "O medo devora a alma "
+        "content": "Criar boas rotinas \u00e9 muito importante, conectar com familia e amigos tamb\u00e9m.",
+        "likes": 0
     }
 ]
